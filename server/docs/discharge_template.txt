@@ -1,0 +1,7 @@
+Standard Discharge Summary Format
+
+1. Patient Info
+2. Diagnosis
+3. Treatment Given
+4. Prescription
+5. Follow Up Instructions

@@ -1,0 +1,5 @@
+Hospital Documentation Policy
+
+• No diagnosis by AI
+• Only documentation generation
+• Human doctor approval required
